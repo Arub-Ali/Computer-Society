@@ -1,0 +1,153 @@
+/* Task 4: Reset - Box Model */
+* {
+  box-sizing: border-box;
+}
+
+/* Task 3: Body */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #222;
+  background: #f4f6fa;
+}
+
+/* Part B + Task 3: Header / Footer */
+header, footer {
+  background: #1f3a5f;
+  color: white;
+  padding: 15px;
+  text-align: center;
+}
+
+footer {
+  font-size: 0.9rem;
+}
+
+/* Part B: Nav links */
+nav a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+}
+
+/* Part B + Task 4: Container - Centred */
+.container {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+main {
+  flex: 3;
+}
+
+aside {
+  flex: 1;
+  background: #eef2f7;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+
+/* Task 2: Grouping */
+h1, h2, h3 {
+  font-family: Georgia, serif;
+}
+
+/* Task 3: Headings */
+h1 {
+  font-size: 2rem;
+  text-transform: uppercase;
+}
+
+h2 {
+  font-size: 1.5rem;
+  color: #1f3a5f;
+  border-bottom: 2px solid #e8a317;
+  padding-bottom: 5px;
+}
+
+h3 {
+  font-size: 1.2rem;
+}
+
+/* Task 3: Paragraphs + Links */
+p {
+  text-align: justify;
+}
+
+a {
+  color: #0b5cad;
+  text-decoration: none;
+}
+
+/* Task 2: Class - Note */
+.note {
+  background: #fff6dd;
+  border-left: 4px solid #e8a317;
+  padding: 10px;
+  font-style: italic;
+  color: blue;
+}
+
+/* Task 2: ID */
+#title {
+  letter-spacing: 2px;
+  color: red;
+}
+
+/* Task 2: Descendant */
+aside h3 {
+  color: #1f3a5f;
+}
+
+main li {
+  margin-bottom: 6px;
+}
+
+/* Task 2: Pseudo-class */
+a:hover {
+  color: #e8a317;
+}
+
+li:first-child {
+  font-weight: bold;
+}
+
+/* Task 4: Cards */
+section {
+  background: white;
+  border: 1px solid #d5dbe5;
+  border-radius: 8px;
+  padding: 15px 20px;
+  margin-bottom: 20px;
+}
+
+/* Other Lab 9 styles */
+form {
+  padding: 20px;
+}
+
+img, video {
+  max-width: 100%;
+}
+
+table {
+  border-collapse: collapse;
+}
+
+td, th {
+  border: 1px solid #888;
+  padding: 6px;
+}
+
+/* Responsive Layout - For small screens */
+@media (max-width: 700px) {
+  .container {
+    flex-direction: column;
+  }
+}

@@ -3,103 +3,75 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Computer Society - Home</title>
+  <title>Computer Society</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <!-- Logo wrapped as a link to the home page (Task 4 - Points 2 & 3) -->
-  <a href="index.html">
-    <img src="images/logo.png" alt="Computer Society logo" width="120">
-  </a>
-  <br>
+  <!-- Part A: Header + Nav -->
+  <header>
+    <h1 id="title">Computer Society</h1>
+    <nav>
+      <a href="#about">About Us</a>
+      <a href="#what">What We Do</a>
+      <a href="#join">How to Join</a>
+      <a href="#glossary">Glossary</a>
+      <a href="#action">Society in Action</a>
+    </nav>
+  </header>
 
-  <!-- Navigation Links (Task 3 - Part B) -->
-  <a href="index.html">Home</a> |
-  <a href="events.html">Events</a> |
-  <a href="register.html">Register</a>
-  <a href="timetable.html">Timetable</a>
-  <br>
-  <a href="#join">Jump to How to Join</a>
+  <!-- Part A: Main + Aside in container -->
+  <div class="container">
+    <main>
+      <section id="about">
+        <h2>About Us</h2>
+        <p class="note">We are a student society for students who love computers, coding and technology. We learn together by building small projects and helping each other.</p>
+        <p>Our society welcomes beginners and experts. Everyone can join, learn and share ideas.</p>
+      </section>
 
-  <!-- Home page content starts here -->
-  <h1>Computer Society</h1>
-  <h2>About Us</h2>
+      <section id="what">
+        <h2>What We Do</h2>
+        <ul>
+          <li>Weekly coding practice</li>
+          <li>Web development workshops</li>
+          <li>Guest talks and competitions</li>
+        </ul>
+      </section>
 
-  <!-- Team photo with caption under About Us (Task 4 - Points 2 & 4) -->
-  <figure>
-    <img src="images/team.jpg" alt="Team photo" width="300">
-    <figcaption>Our team at the 2026 workshop</figcaption>
-  </figure>
+      <section id="join">
+        <h2>How to Join</h2>
+        <p>Fill the membership form on the Join page or contact us by email. Membership is free for all students.</p>
+      </section>
 
-  <h3>Our Mission</h3>
-  <h4>Empowering students through technology and innovation.</h4>
+      <section id="glossary">
+        <h2>Glossary</h2>
+        <p><b>HTML:</b> Structure of a webpage. <b>CSS:</b> Style of a webpage.</p>
+      </section>
 
-  <p>
-    Our society helps students build practical coding skills.<br>
-    We organize weekly sessions and hands-on workshops for all skill levels.
-  </p>
-  <hr>
+      <section id="action">
+        <h2>Society in Action</h2>
+        <p>See our photos, videos and events from recent activities.</p>
+      </section>
+    </main>
 
-  <!-- Text Formatting (Task 2 - Part B) -->
-  <p>
-    Joining our society is a <strong>very important</strong> step for your career.
-    We offer <em>practical training</em> and <mark>free resources</mark> for beginners.
-    Even simple formulas like H<sub>2</sub>O and 10<sup>2</sup> can be modeled using <code>HTML and Python</code>.
-  </p>
+    <!-- Part A: Aside -->
+    <aside>
+      <h3>News</h3>
+      <article>
+        <h3>Announcements</h3>
+        <p>New web workshop this Friday at 2 PM.</p>
+      </article>
+      <article>
+        <h3>Important News</h3>
+        <p>Coding competition registrations are now open.</p>
+      </article>
+    </aside>
+  </div>
 
-  <blockquote>
-    "Technology is best when it brings people together."
-  </blockquote>
-
-  <pre>
-Meeting Schedule:
-Day:   Friday
-Time:  2:00 PM
-  </pre>
-
-  <!-- Lists (Task 2 - Part C) -->
-  <h2>What We Do</h2>
-  <ul>
-    <li>Workshops</li>
-    <li>Coding contests</li>
-    <li>Seminars</li>
-    <li>Project showcases</li>
-  </ul>
-
-  <h2 id="join">How to Join</h2>
-  <ol>
-    <li>Open the university website.</li>
-    <li>
-      Click on the admission link.
-      <ul>
-        <li>Undergraduate Admissions</li>
-        <li>Graduate Admissions</li>
-      </ul>
-    </li>
-    <li>Fill out the registration form.</li>
-    <li>Submit your application.</li>
-  </ol>
-
-  <!-- External Link under How to Join (Task 3 - Part B) -->
-  <p>
-    <a href="https://w3.org" target="_blank" rel="noopener" title="Open W3C website">Learn about the web</a>
-  </p>
-
-  <!-- Description List (Task 2 - Part C) -->
-  <h2>Glossary</h2>
-  <dl>
-    <dt>HTML</dt>
-    <dd>HyperText Markup Language used to structure web pages.</dd>
-    <dt>Browser</dt>
-    <dd>Software used to access and display websites.</dd>
-    <dt>URL</dt>
-    <dd>Uniform Resource Locator, the web address of a page.</dd>
-  </dl>
-
-  <!-- Email Link (Task 3 - Part B) -->
-  <p>
-    <a href="mailto:society@example.com">Email us</a>
-  </p>
+  <!-- Part A: Footer -->
+  <footer>
+    <p>&copy; 2026 Computer Society | <a href="mailto:you@example.com">you@example.com</a></p>
+  </footer>
 
 </body>
 </html>
